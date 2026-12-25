@@ -1,0 +1,3 @@
+@echo off
+echo Launching World Master Pro Max AI · ASTRA 6.3 in Standalone App Window...
+start "" chrome --app="https://ais-dev-n55o4fzko2ukw5mskycaqa-856490334677.asia-east1.run.app" --new-window || start "" msedge --app="https://ais-dev-n55o4fzko2ukw5mskycaqa-856490334677.asia-east1.run.app" --new-window

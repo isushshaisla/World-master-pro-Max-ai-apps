@@ -1,0 +1,6 @@
+{
+  "name": "World Master Pro Max AI",
+  "description": "Futuristic AI voice companion with animated 2D character, multilingual voice assistant, Gemini multimodal vision, YouTube controls, and Android device bridge.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

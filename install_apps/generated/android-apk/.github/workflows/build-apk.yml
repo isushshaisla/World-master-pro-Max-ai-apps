@@ -1,0 +1,26 @@
+name: Build Android APK
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+      - name: Build Debug & Release APK
+        run: gradle assembleDebug assembleRelease
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: World-Master-Pro-Max-AI-ASTRA-6-3-APK
+          path: app/build/outputs/apk/**/*.apk

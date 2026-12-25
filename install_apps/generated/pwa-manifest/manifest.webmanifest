@@ -1,0 +1,11 @@
+{
+  "id": "/",
+  "name": "World Master Pro Max AI · ASTRA 6.3",
+  "short_name": "ASTRA 6.3",
+  "start_url": "https://ais-dev-n55o4fzko2ukw5mskycaqa-856490334677.asia-east1.run.app",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#060714",
+  "background_color": "#060714",
+  "description": "ASTRA 6.3 — Multimodal Bengali & English AI Assistant with Live Voice & YouTube Automation."
+}
