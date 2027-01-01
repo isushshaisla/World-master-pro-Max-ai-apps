@@ -6,3 +6,10 @@ coverage/
 *.log
 .env*
 !.env.example
+.godot/
+.import/
+*.import
+la-ultima-luz/build/
+!la-ultima-luz/build/
+!la-ultima-luz/build/web/
+!la-ultima-luz/build/web/**
