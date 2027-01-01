@@ -9,10 +9,12 @@ Sube todo el contenido de `build/web/` a la carpeta pública de tu hosting. El s
 ## Jugar
 
 - Movimiento: `WASD` o flechas
-- Reiniciar: `R` o `Espacio`
+- Impulso breve con invulnerabilidad: `Mayús`, `Espacio` o botón táctil «Impulso» (recarga: 2,2 s)
+- Pausa: `Esc` o `P`; `R` devuelve al inicio
+- Al ganar o perder: `Espacio` vuelve a jugar; `R` regresa a la portada
 - Móvil: controla el movimiento desde el círculo táctil inferior izquierdo
 
-Objetivo: recuperar los seis fragmentos sin permitir que la luz llegue a cero y entrar al portal.
+Objetivo: recuperar los seis fragmentos sin permitir que la luz llegue a cero y entrar al portal. El impulso aturde a los enemigos; recoge fragmentos para recuperar luz. El mejor tiempo se guarda localmente en el dispositivo.
 
 ## Exportar
 
